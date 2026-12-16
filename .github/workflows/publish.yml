@@ -6,6 +6,8 @@ on:
 
 jobs:
   publish-artifacts:
+    permissions:
+      contents: write
     name: "Release Play Antora UI"
     runs-on: ubuntu-22.04
     steps:
